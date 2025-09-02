@@ -47,3 +47,8 @@ management:
       order: DOWN, OUT_OF_SERVICE, UNKNOWN, UP
     ldap:
       enabled: false # disable ldap health check by default
+apollo:
+  portal:
+    envs: DEV   # 定义你要支持的环境，比如只要 DEV 就写 DEV
+  meta:
+    DEV: http://localhost:8090   # 这里配置 AdminService 地址
